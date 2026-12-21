@@ -1,0 +1,78 @@
+Unity 2022.3.62f2c1 | Play Mode
+PASS P1 logged in with Lua auction
+PASS Resources / rules v1
+PASS Bad item reference rejected; v1 retained
+PASS Isolated v2 published without changing live v1
+PASS Stale v1 rejected
+PASS P1 initial wallet and step
+FRAME 01-start 2560x1267 P1 Online #1 rev=1 save=0
+PASS Lua button: Bid 490
+PASS Submitted: Bid 490
+PASS P1 reserves 490
+PASS Lua button: Guild
+PASS Submitted: Guild
+PASS Guild hides unaffordable offers
+PASS Attempt direct purchase
+PASS Server rejects reserved funds
+FRAME 02-reserved 2560x1267 P1 Online #1 rev=2 save=0
+PASS Lua button: Bid 500
+PASS Submitted: Bid 500
+PASS P2 becomes highest
+FRAME 03-outbid 2560x1267 P2 Online #1 rev=3 save=0
+PASS P1 funds released and Guild tab restored
+FRAME 04-released 2560x1267 P1 Online #1 rev=3 save=1
+PASS Lua button: Buy Guild Key for 20
+PASS Submitted: Buy Guild Key for 20
+PASS Reply lost; stale wallet hidden
+FRAME 05-backoff 2560x1267 P1 Backoff #1 rev=-1 save=1
+PASS Re-authenticated and synced
+PASS One debit and one key after reconnect
+FRAME 06-recovered 2560x1267 P1 Online #2 rev=4 save=1
+PASS Lua button: Buy Guild Key for 20
+PASS Submitted: Buy Guild Key for 20
+PASS Second purchase reaches limit
+PASS Attempt third purchase
+PASS Daily cap enforced by server
+PASS Lua button: Promote P2
+PASS Submitted: Promote P2
+PASS P2 officer
+FRAME 07-officer 2560x1267 P1 Online #2 rev=6 save=1
+PASS Lua button: Transfer to P2
+PASS Submitted: Transfer to P2
+PASS Only P2 is leader
+PASS Old leader attempts removal
+PASS Old leader denied
+FRAME 08-transfer 2560x1267 P1 Online #2 rev=7 save=1
+PASS Lua button: Guild
+PASS Submitted: Guild
+PASS Lua button: Remove P3
+PASS Submitted: Remove P3
+PASS New leader removed P3
+FRAME 09-roster 2560x1267 P2 Online #1 rev=8 save=0
+PASS Lua button: Guild
+PASS Submitted: Guild
+PASS P3 no longer has guild access
+PASS Lua button: Auction
+PASS Submitted: Auction
+PASS P2 paid 500 and received one sword
+PASS Second advance did not settle twice
+FRAME 10-sold 2560x1267 P2 Online #1 rev=9 save=1
+PASS Lua button: Watch this item
+PASS Submitted: Watch this item
+PASS Saved and reloaded P2 watch
+FRAME 11-watch 2560x1267 P2 Online #1 rev=9 save=2
+PASS Lua button: Unwatch
+PASS Submitted: Unwatch
+PASS Newer slot written
+PASS Corrupt newest slot; older watch restored; assets unchanged
+FRAME 12-fallback 2560x1267 P2 Online #1 rev=9 save=2
+PASS P1 profile and inventory isolated
+PASS TCP P1 and P2 online
+PASS Lua button: Bid 110
+PASS Submitted: Bid 110
+PASS TCP P2 sees P1 bid through heartbeat
+PASS TCP P2 counters 120
+PASS TCP P1 sees P2 counter
+PASS TCP balances and bidder identity
+FRAME 13-tcp 2560x1267 P1 Online #1 rev=3 save=0
+MARKET_PLAY_OK 63
