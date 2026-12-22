@@ -82,7 +82,7 @@ PASS Cancelled removal
 PASS UGUI click kick3
 PASS UGUI click confirm
 PASS New leader removed P3
-FRAME 14-roster 2560x1267 P2 Online #1 rev=8 save=1
+FRAME 14-roster 2560x1267 P2 Online #1 rev=8 save=0
 PASS UGUI click account
 PASS UGUI click actor3
 PASS UGUI click guild
@@ -99,7 +99,7 @@ PASS UGUI click account
 PASS UGUI click lab
 PASS UGUI click skip
 PASS Second advance did not settle twice
-FRAME 15-sold 2560x1267 P2 Online #1 rev=9 save=2
+FRAME 15-sold 2560x1267 P2 Online #1 rev=9 save=1
 PASS UGUI click watch
 PASS UGUI click account
 PASS UGUI click lab
@@ -108,7 +108,7 @@ PASS UGUI click account
 PASS UGUI click lab
 PASS UGUI click load
 PASS Saved and reloaded P2 watch
-FRAME 16-watch 2560x1267 P2 Online #1 rev=9 save=3
+FRAME 16-watch 2560x1267 P2 Online #1 rev=9 save=2
 PASS UGUI click watch
 PASS UGUI click account
 PASS UGUI click lab
@@ -118,7 +118,7 @@ PASS UGUI click account
 PASS UGUI click lab
 PASS UGUI click load
 PASS Corrupt slot falls back; assets unchanged
-FRAME 17-fallback 2560x1267 P2 Online #1 rev=9 save=3
+FRAME 17-fallback 2560x1267 P2 Online #1 rev=9 save=2
 PASS UGUI click account
 PASS UGUI click actor1
 PASS P1 profile and inventory isolated
