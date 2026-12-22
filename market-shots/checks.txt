@@ -125,7 +125,7 @@ PASS P1 profile and inventory isolated
 PASS UGUI click account
 PASS UGUI click lab
 PASS UGUI click tcp
-PASS TCP P1 and P2 online
+PASS Independent SQLite server: TCP P1 and P2 online
 PASS UGUI click bid
 PASS UGUI click confirm
 PASS TCP P2 sees P1 bid through heartbeat
@@ -137,7 +137,7 @@ PASS TCP P1 sees P2 counter
 PASS TCP identity and unfreeze
 PASS Stale dialog dismissed and old action rejected
 PASS UGUI click auction
-FRAME 18-tcp 2560x1267 P1 Online #1 rev=3 save=1
+FRAME 18-tcp 2560x1267 P1 Online #1 rev=3 save=0
 PASS UGUI click shop
 PASS UGUI click buy2
 PASS UGUI click confirm
