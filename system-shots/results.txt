@@ -1,0 +1,25 @@
+EXP_PASS 1 幸存者点燃了灯塔。
+EXP_PASS 2 两次有效命中，守卫倒下。
+EXP_PASS 3 冰墙融化，两点魔力全部用在有效释放上。
+EXP_PASS 4 完成两段突刺，抵达第四格。
+EXP_PASS 5 击碎石门。
+EXP_PASS 6 交付 42 号剑，41 号仍在手中。
+EXP_PASS 7 药剂和地图都已收好。
+EXP_PASS 8 套装抵御了寒潮。
+EXP_PASS 9 悬赏交付，移除事件订阅。
+EXP_PASS 10 查到原回执，星章共 1 枚。
+EXP_PASS 11 山门开启，留下 3 金。
+EXP_PASS 12 新会长任命了赤焰。
+EXP_PASS 13 好友邀请已送达。
+EXP_PASS 14 按序读到集合、北门。
+EXP_PASS 15 四名队员进入同一副本。
+EXP_PASS 16 避开守卫到达山口。
+EXP_PASS 17 两份委托各自完成。
+EXP_PASS 18 两人顺利通过，开门提示只出现一次。
+EXP_PASS 19 两份进度相互隔离。
+EXP_PASS 20 通过自己设计的机关。
+EXP_PASS 21 同一串输入得到同一结果。
+EXP_PASS 22 预测与权威位置一致。
+EXP_PASS 23 全队已领取并安全离开。
+EXP_PASS 24 第四帧银岚位于冰桥，直播端未泄露后两帧。
+EXP_RESULT 0 clicks=186
