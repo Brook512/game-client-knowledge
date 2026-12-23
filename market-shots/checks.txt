@@ -137,10 +137,20 @@ PASS TCP P1 sees P2 counter
 PASS TCP identity and unfreeze
 PASS Stale dialog dismissed and old action rejected
 PASS UGUI click auction
-FRAME 18-tcp 2560x1267 P1 Online #1 rev=3 save=0
+FRAME 18-tcp 2560x1267 P1 Online #1 rev=3 save=1
 PASS UGUI click shop
 PASS UGUI click buy2
 PASS UGUI click confirm
 PASS TCP badge purchase completed
+PASS Automatic reconciliation opens receipt
+PASS Fresh login and same order confirmed
+FRAME 19-reconcile 2560x1267 P1 Online #2 rev=4 save=2
+PASS UGUI click receiptOK
 PASS Badge limit and auction exclusivity
-MARKET_PLAY_OK 126
+PASS UGUI click account
+PASS UGUI click orders
+PASS Manual order lookup
+PASS Read-only lookup did not repurchase
+FRAME 20-receipt 2560x1267 P1 Online #2 rev=4 save=2
+PASS UGUI click receiptOK
+MARKET_PLAY_OK 134
